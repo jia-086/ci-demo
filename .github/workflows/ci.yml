@@ -13,4 +13,4 @@ jobs:
       - name: install
         run: pip install -r requirements.txt
       - name: run test
-        run: pytest
+        run: python -m pytest
